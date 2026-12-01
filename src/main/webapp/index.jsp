@@ -1,1 +1,1 @@
-﻿<html><body><h>Application Web CI - Version </h><p>Projet DevOps avec GitHub, Jenkins et Maven</p></body></html>
+﻿<html><body><h1>Application Web CI - Version 2</h1><p>Cette version a ete envoyee sur GitHub par un push.</p></body></html>
