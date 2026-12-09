@@ -4,7 +4,7 @@ FROM tomcat:11.0-jdk21-temurin
 RUN rm -rf /usr/local/tomcat/webapps/*
 
 # Deploy your application
-COPY target/ci-webapp.war /usr/local/tomcat/webapps/ROOT.war
+COPY target/*.war /usr/local/tomcat/webapps/ROOT.war
 
 # Expose Tomcat port
 EXPOSE 8080
